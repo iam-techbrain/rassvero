@@ -3,7 +3,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    image: rassvero-coming-soon:latest
+    image: rassvero-ecommerce:latest
     container_name: rassvero-web-app
     restart: unless-stopped
     ports:
